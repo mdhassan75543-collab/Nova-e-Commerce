@@ -17,6 +17,7 @@ body{
 
 /* NAVBAR */
 .navbar{
+  background-color: #383432;
   height: 65px;
   width: 100%;
   display: flex;
@@ -27,9 +28,20 @@ body{
 
 .home, a{
   text-decoration: none;
-  color: #000;
+  color: #fafafa;
   font-size: 20px;
   font-weight: bold;
+}
+
+/* container */
+
+.containers{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+
 }
 
 /* NAV-IMAGE */
@@ -42,26 +54,64 @@ body{
   position: absolute;
   display: flex;
   justify-content: center;
-  bottom: 80px;
-  font-size: 20px;
-  font-weight: bold;
-  color: white;
-  background-color: rgba(0, 0, 0, 0.5);
-  width: 100%;
+  top: 80px;
+  left:15px;;
+  font-size: 65px;
+  font-weight: 400;
+  color: rgb(37, 21, 21);
 }
 /* SHOPPING CART */
-.box-container{
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;  
-}
 
+
+#collections{
+  font-size: 70px;
+  font-weight: 500;
+  Display: flex;
+  justify-content: center;
+  background-color: #a08e85;
+  color: #140000;
+}
 .box{
   width: 15%;
   height: 300px;
   padding: 20px;
   border: 2px solid #000;
+  border-radius: 6px;
 }
 
+/* box-set */
+
+#img1 {
+  height: 200px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.box-mg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.box-mg h4 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.B-btn {
+  padding: 6px 16px;
+  font-size: 15px;
+  text-decoration: none;
+  background-color: rgb(229, 200, 200);
+  color: rgb(0, 0, 0);
+  border-radius: 5px;
+  width: fit-content;
+}
+
+.B-btn:hover{
+  color: cyan;
+  background-color: darkslategrey;
+}
