@@ -33,6 +33,14 @@ body{
   font-weight: bold;
 }
 
+.home a:hover{
+  background-color: #2f2a2a;
+  color: #ffffff;
+  padding: 5px 10px;
+  transition: 0.3s ease;
+  border-radius: 5px;
+}
+
 /* container */
 
 .containers{
@@ -121,7 +129,7 @@ body{
 
 
 #about{
-  font-size: 70px;
+  font-size: 50px;
   font-weight: 500;
   Display: flex;
   justify-content: center;
